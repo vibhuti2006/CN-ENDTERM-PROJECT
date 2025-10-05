@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Computer Network Project</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: 'Arial', sans-serif;
+        background: #0f172a;
+        color: #e2e8f0;
+        min-height: 100vh;
+        padding: 40px 20px;
+      }
+
+      .container {
+        max-width: 900px;
+        margin: 0 auto;
+      }
+
+      header {
+        text-align: center;
+        margin-bottom: 60px;
+        padding-bottom: 30px;
+        border-bottom: 2px solid #1e293b;
+      }
+
+      h1 {
+        color: #38bdf8;
+        font-size: 2.8em;
+        margin-bottom: 10px;
+        letter-spacing: -1px;
+      }
+
+      .tagline {
+        color: #94a3b8;
+        font-size: 1.1em;
+        margin-top: 15px;
+      }
+
+      .card {
+        background: #1e293b;
+        border-radius: 12px;
+        padding: 30px;
+        margin-bottom: 30px;
+        border-left: 4px solid #38bdf8;
+        transition: transform 0.2s ease;
+      }
+
+      .card:hover {
+        transform: translateX(5px);
+      }
+
+      .card h2 {
+        color: #38bdf8;
+        font-size: 1.4em;
+        margin-bottom: 20px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .card h2::before {
+        content: '▸';
+        color: #22d3ee;
+      }
+
+      ul {
+        list-style: none;
+      }
+
+      .link-list li {
+        margin-bottom: 12px;
+      }
+
+      .link-list a {
+        display: inline-block;
+        color: #94a3b8;
+        text-decoration: none;
+        padding: 12px 20px;
+        background: #0f172a;
+        border-radius: 8px;
+        transition: all 0.3s ease;
+        width: 100%;
+        border: 1px solid #334155;
+      }
+
+      .link-list a:hover {
+        background: #38bdf8;
+        color: #0f172a;
+        border-color: #38bdf8;
+        padding-left: 30px;
+      }
+
+      .download-list {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+        gap: 15px;
+      }
+
+      .download-list a {
+        display: block;
+        padding: 20px;
+        background: #0f172a;
+        border: 1px solid #334155;
+        border-radius: 8px;
+        text-align: center;
+        color: #94a3b8;
+        text-decoration: none;
+        transition: all 0.3s ease;
+        font-size: 0.9em;
+      }
+
+      .download-list a:hover {
+        background: #22d3ee;
+        color: #0f172a;
+        border-color: #22d3ee;
+        transform: translateY(-3px);
+      }
+
+      .download-list a::before {
+        display: block;
+        font-size: 2em;
+        margin-bottom: 8px;
+      }
+
+      .download-list a[href$=".txt"]::before {
+        content: '📄';
+      }
+
+      .download-list a[href$=".png"]::before {
+        content: '🎨';
+      }
+
+      .download-list a[href$=".jpg"]::before {
+        content: '🖼️';
+      }
+
+      footer {
+        text-align: center;
+        margin-top: 60px;
+        padding-top: 30px;
+        border-top: 2px solid #1e293b;
+        color: #475569;
+      }
+
+      @media (max-width: 600px) {
+        h1 {
+          font-size: 2em;
+        }
+
+        .download-list {
+          grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Computer Network Project</h1>
+        <p class="tagline">Access project resources and documentation</p>
+      </header>
+
+      <div class="card">
+        <h2>Pages</h2>
+        <ul class="link-list">
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Text Documents</h2>
+        <ul class="download-list">
+          <li><a href="/sample1.txt">sample1.txt</a></li>
+          <li><a href="/sample2.txt">sample2.txt</a></li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Images & Graphics</h2>
+        <ul class="download-list">
+          <li><a href="/logo1.png">logo1.png</a></li>
+          <li><a href="/logo2.png">logo2.png</a></li>
+          <li><a href="/image1.jpg">image1.jpg</a></li>
+          <li><a href="/image2.jpg">image2.jpg</a></li>
+        </ul>
+      </div>
+
+      <footer>
+        <p>Network Project Portal • 2025</p>
+      </footer>
+    </div>
+  </body>
+</html>
